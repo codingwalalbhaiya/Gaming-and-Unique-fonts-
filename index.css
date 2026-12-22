@@ -215,6 +215,39 @@ body{
 }
 
 
+.style-examples {
+  margin: 25px 0;
+  padding: 18px;
+  background: #1a1a2e;
+  border-radius: 10px;
+  border: 1px solid #2a2a4a;
+  color: #ffffff;
+}
+.style-examples h3 {
+  margin: 0 0 6px 0;
+  font-size: 1.2rem;
+}
+.style-examples p {
+  margin: 0 0 14px 0;
+  font-size: 0.9rem;
+  color: #bbbbbb;
+}
+.example-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.example-tags span {
+  background: #16213e;
+  color: #f1f1f1;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  border: 1px solid #2e3b5e;
+}
+
+
+
 @media (max-width: 600px) {
     .footer-container {
         flex-direction: column;
